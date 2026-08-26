@@ -1,5 +1,14 @@
 # Vikunja MCP Server
 
+> **Status: Claude-in-the-loop only — not on any critical path.**
+>
+> As of 2026-08-26 the task-capture system talks to the Vikunja REST API directly:
+> Tasker from the phone, and cron workers on the droplet. This MCP server exists so
+> *Claude* can read and write tasks during a conversation. Nothing automated depends
+> on it, and an outage here does not affect capture, enrichment, or review.
+>
+> See `inanna/docs/superpowers/specs/2026-08-26-task-capture-design.md`.
+
 A Model Context Protocol (MCP) server that enables AI assistants to interact with Vikunja task management instances.
 
 ## Features
